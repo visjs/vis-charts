@@ -1,0 +1,339 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Package > Exported files 1`] = `
+Object {
+  "files": Object {
+    "LICENSE-APACHE-2.0": Object {
+      "empty": false,
+    },
+    "LICENSE-MIT": Object {
+      "empty": false,
+    },
+    "README.md": Object {
+      "empty": false,
+    },
+    "declarations/index.d.ts": Object {
+      "empty": false,
+    },
+    "dist/img/network/acceptDeleteIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/addNodeIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/backIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/connectIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/cross.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/cross2.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/deleteIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/downArrow.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/editIcon.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/leftArrow.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/minus.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/plus.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/rightArrow.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/upArrow.png": Object {
+      "empty": false,
+    },
+    "dist/img/network/zoomExtends.png": Object {
+      "empty": false,
+    },
+    "dist/vis.css": Object {
+      "empty": false,
+    },
+    "dist/vis.css.map": Object {
+      "empty": false,
+    },
+    "dist/vis.js": Object {
+      "empty": false,
+    },
+    "dist/vis.js.map": Object {
+      "empty": false,
+    },
+    "dist/vis.min.css": Object {
+      "empty": false,
+    },
+    "dist/vis.min.css.map": Object {
+      "empty": false,
+    },
+    "dist/vis.min.js": Object {
+      "empty": false,
+    },
+    "dist/vis.min.js.map": Object {
+      "empty": false,
+    },
+    "esnext/esm/index.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/esm/index.js": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.js": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.min.mjs": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.min.mjs.map": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.mjs": Object {
+      "empty": false,
+    },
+    "esnext/esm/vis-charts.mjs.map": Object {
+      "empty": false,
+    },
+    "esnext/index.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/index.js": Object {
+      "empty": false,
+    },
+    "esnext/umd/index.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/umd/index.js": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.cjs": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.cjs.map": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.js": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.min.cjs": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.min.cjs.map": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "esnext/umd/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "package.json": Object {
+      "empty": false,
+    },
+    "peer/esm/index.d.ts": Object {
+      "empty": false,
+    },
+    "peer/esm/index.js": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.js": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.min.mjs": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.min.mjs.map": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.mjs": Object {
+      "empty": false,
+    },
+    "peer/esm/vis-charts.mjs.map": Object {
+      "empty": false,
+    },
+    "peer/index.d.ts": Object {
+      "empty": false,
+    },
+    "peer/index.js": Object {
+      "empty": false,
+    },
+    "peer/umd/index.d.ts": Object {
+      "empty": false,
+    },
+    "peer/umd/index.js": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.cjs": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.cjs.map": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.js": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.min.cjs": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.min.cjs.map": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "peer/umd/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "standalone/esm/index.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/esm/index.js": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.js": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.min.mjs": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.min.mjs.map": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.mjs": Object {
+      "empty": false,
+    },
+    "standalone/esm/vis-charts.mjs.map": Object {
+      "empty": false,
+    },
+    "standalone/index.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/index.js": Object {
+      "empty": false,
+    },
+    "standalone/umd/index.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/umd/index.js": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.cjs": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.cjs.map": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.js": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.js.map": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.min.cjs": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.min.cjs.map": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.min.d.ts": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.min.js": Object {
+      "empty": false,
+    },
+    "standalone/umd/vis-charts.min.js.map": Object {
+      "empty": false,
+    },
+    "styles/vis-charts.css": Object {
+      "empty": false,
+    },
+    "styles/vis-charts.css.map": Object {
+      "empty": false,
+    },
+    "styles/vis-charts.min.css": Object {
+      "empty": false,
+    },
+    "styles/vis-charts.min.css.map": Object {
+      "empty": false,
+    },
+  },
+  "name": "vis-charts",
+}
+`;
