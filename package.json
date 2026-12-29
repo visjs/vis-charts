@@ -231,7 +231,7 @@
     "vis-graph3d": "7.0.4",
     "vis-network": "10.3.14",
     "vis-timeline": "8.8.2",
-    "vis-util": "6.0.4",
+    "vis-util": "6.1.0",
     "vitest": "5.1.2"
   },
   "allowScripts": {
