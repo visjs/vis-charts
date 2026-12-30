@@ -226,7 +226,7 @@
     "semantic-release": "26.0.2",
     "shx": "0.4.0",
     "uuid": "14.0.3",
-    "vis-data": "8.0.6",
+    "vis-data": "8.0.7",
     "vis-dev-utils": "7.3.5",
     "vis-graph3d": "7.0.4",
     "vis-network": "10.3.14",
